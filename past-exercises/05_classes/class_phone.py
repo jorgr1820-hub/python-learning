@@ -1,4 +1,4 @@
-class phone:
+class Phone:
     def __init__(self,brand):
         self.brand = brand
         self.battery = 100  
@@ -26,7 +26,7 @@ class phone:
 
 
 
-phone1 = phone("iPhone")
+phone1 = Phone("iPhone")
 phone1.use()
 phone1.use()
 phone1.use()

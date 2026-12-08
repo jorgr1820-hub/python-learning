@@ -69,14 +69,19 @@ Do **not** create a new top-level numbered folder for a project — only for ent
 ## Current structure
 
 ```
-python/
+past-exercises/
 ├── 01_fundamentals/        # Basic syntax, variables, conditionals, input/output
 ├── 02_functions/           # Functions, parameters, return values, scope
 ├── 03_dictionaries/        # Dictionaries, keys(), values(), items(), methods
+│   └── student_control/    # Project v1: student records with dictionaries and CSV
 ├── 04_lists_and_loops/     # Lists, for/while loops, range(), iterables
 ├── 05_classes/             # Object-oriented programming, __init__, methods
+│   ├── extra_oop/          # Extra practice: Employee, abstract User, Vehicle
+│   ├── oop_pillars/        # Encapsulation, inheritance, abstraction, polymorphism
+│   └── student_control/    # Project v2: the same app rewritten with classes
 ├── 06_exceptions/          # Try/except, error handling, input validation
 └── 07_files/
+    ├── txt/                # Reading and writing plain text files
     ├── csv/                # Reading and writing CSV files using the csv module
     │   └── video_games/    # Project: video game catalog stored in CSV
     └── json/               # Reading and writing JSON files using the json module

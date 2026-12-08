@@ -10,7 +10,7 @@ def add_nums(a, b):
     return a + b
 
 
-def substrac_nums(a, b):
+def subtract_nums(a, b):
     return a - b
 
 
@@ -41,7 +41,7 @@ def operations(decision, current_result):
                 return add_nums(current_result, num)
             elif decision == 2:
                 print("The operator selected was 2-Subtract")
-                return substrac_nums(current_result, num)
+                return subtract_nums(current_result, num)
             elif decision == 3:
                 print("The operator selected was 3-Multiply")
                 return multiply_nums(current_result, num)

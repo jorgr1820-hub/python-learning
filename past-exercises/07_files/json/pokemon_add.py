@@ -5,6 +5,7 @@
 # Finally save the new Pokemon to the file.
 
 import json
+import os
 
 
 def read_json_file(file_path):
@@ -32,7 +33,7 @@ def print_pokemons(pokemons):
 
 
 def main():
-    file_path = "/Users/jordan.guzman/python/07_files/json/pokemon.json"
+    file_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "pokemon.json")
 
     pokemons = read_json_file(file_path)
     print_pokemons(pokemons)
