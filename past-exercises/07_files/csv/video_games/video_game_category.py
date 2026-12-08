@@ -5,8 +5,9 @@
 # Displays the content on screen in a readable format, line by line
 
 import csv
+import os
 
-CSV_PATH = "/Users/jordan.guzman/python/07_files/csv/video_games/video_game.csv"
+CSV_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "video_game.csv")
 
 
 def read_csv_file():

@@ -1,8 +1,9 @@
 import json
+import os
 
 def write_json_file(pokemon_list):
     with open(
-        "/Users/jordan.guzman/python/07_files/json/pokemon.json",
+        os.path.join(os.path.dirname(os.path.abspath(__file__)), "pokemon.json"),
         "w"
     ) as json_pokemon:
         json.dump(pokemon_list, json_pokemon, indent=4)

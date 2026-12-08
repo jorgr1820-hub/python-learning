@@ -43,7 +43,7 @@
 ## Cómo correr
 
 ```bash
-cd past-exercises/ejercicios_OOP/extra_oop
+cd past-exercises/05_classes/extra_oop
 python3 employee.py
 python3 users.py
 python3 vehicles.py

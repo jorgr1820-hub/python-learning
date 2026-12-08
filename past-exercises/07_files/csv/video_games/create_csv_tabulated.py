@@ -2,8 +2,9 @@
 # of the exercise above that saves the file separated by tabs instead of commas.
 
 import csv
+import os
 
-CSV_PATH = "/Users/jordan.guzman/python/07_files/csv/video_games/video_game_tabulated.csv"
+CSV_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "video_game_tabulated.csv")
 
 video_games = []
 

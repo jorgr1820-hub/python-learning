@@ -10,11 +10,11 @@ def add_nums(a,b):
     return a + b 
 
 
-def substrac_nums(a,b):
+def subtract_nums(a,b):
     return a - b 
 
 
-def miltiply_nums(a,b):
+def multiply_nums(a,b):
     return a * b 
 
 
@@ -39,10 +39,10 @@ while decision < 1 or decision > 4:
                 result = add_nums(nums_a,nums_b)
                 break
             elif decision == 2:
-                result = substrac_nums(nums_a,nums_b)
+                result = subtract_nums(nums_a,nums_b)
                 break
             elif decision == 3:
-                result = miltiply_nums(nums_a,nums_b)
+                result = multiply_nums(nums_a,nums_b)
                 break
             else:
                 result = divide_nums(nums_a,nums_b)
