@@ -24,7 +24,8 @@ past-exercises/
 ├── 04_lists_and_loops/
 ├── 05_classes/             (extra_oop/, oop_pillars/, student_control/ = v2, class version)
 ├── 06_exceptions/
-└── 07_files/               (txt/, csv/, json/)
+├── 07_files/               (txt/, csv/, json/)
+└── 08_decorators/          (decorator_practice/)
 Archivados/                 long-term summaries of each finished task (Spanish)
 ```
 - Topic folders are `##_topic_name`. A new top-level folder only for a genuinely new topic (next number). Never for a project.
