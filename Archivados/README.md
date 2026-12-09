@@ -61,6 +61,7 @@ carpeta y se anota aqui.
 | 2026-10-04 | [Practica OOP](2026-10-04-practica-oop.md) | Composicion, referencias, fachada, properties, fabrica, recursion, serializacion CSV, Git y PR | PR #3 abierto |
 | 2026-10-20 | [Los 4 pilares de OOP y criterio de diseno](2026-10-20-pilares-oop.md) | Invariantes y sus puertas, Template Method, clases abstractas (ABC), herencia multiple, MRO y mixins, Liskov, Decimal vs float | PR #3 abierto |
 | 2026-12-08 | [Practica de clases](2026-12-08-practica-clases.md) | Rectangle con validacion, Animal/Dog/Cat con sobrescritura, Product/Inventory con composicion, tests de consola con mock | En `test`, sin PR |
+| 2026-12-08 | [Decoradores](2026-12-08-decoradores.md) | Decoradores, functools.wraps, *args/**kwargs, bool como int, property calculada de edad | En `test`, PR #9 abierto |
 
 ---
 
