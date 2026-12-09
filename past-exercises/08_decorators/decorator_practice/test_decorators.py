@@ -108,6 +108,9 @@ class TestUser(unittest.TestCase):
         birth = date(2000, 1, 1)
         self.assertEqual(User(birth).date_of_birth, birth)
 
+    def test_repr_shows_date_of_birth(self):
+        self.assertEqual(repr(User(date(2000, 1, 1))), "User(date_of_birth=2000-01-01)")
+
     def test_age_is_a_property(self):
         self.assertIsInstance(User.__dict__["age"], property)
 

@@ -24,6 +24,10 @@ class User:
         # Computed on every access so it is never out of date.
         return calculate_age(self.date_of_birth, date.today())
 
+    def __repr__(self):
+        # Readable form for prints and logs such as @log_call.
+        return f"User(date_of_birth={self.date_of_birth})"
+
 
 def require_adult(func):
     @wraps(func)

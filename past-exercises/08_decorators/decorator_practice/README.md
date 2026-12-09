@@ -5,7 +5,8 @@
 | `log_call.py` | 1: `@log_call` imprime parámetros y retorno | ✅ |
 | `require_numbers.py` | 2: `@require_numbers` exige que todos los parámetros sean números | ✅ |
 | `adult_user.py` | 3: `User` con `date_of_birth` y `age`, y `@require_adult` | ✅ |
-| `test_decorators.py` | verificación de los tres | 20/20 ✅ |
+| `usage_example.py` | ejemplo: `User` con los tres decoradores en uso, combinados | ✅ |
+| `test_decorators.py` | verificación de los tres | 21/21 ✅ |
 
 Cómo correrlo (desde esta carpeta):
 
@@ -14,6 +15,7 @@ python3 -m unittest test_decorators -v
 python3 log_call.py
 python3 require_numbers.py
 python3 adult_user.py
+python3 usage_example.py
 ```
 
 ---
@@ -45,4 +47,6 @@ Casos extra (no pedidos): `@log_call` conserva el nombre de la función (`test_k
 - **`age` es property y no atributo:** se calcula cada vez a partir de `date_of_birth`, así nunca queda desactualizada cuando pasa un cumpleaños.
 - **`calculate_age(date_of_birth, today)` separada:** así el cálculo se prueba con fechas fijas (el día antes y el día del cumpleaños) sin depender de la fecha real en que se corren los tests.
 - **Mayor de edad = 18:** la mayoría de edad en Costa Rica. Vive en la constante `ADULT_AGE`.
+- **Decoradores apilados en `usage_example.py`:** se aplican de abajo hacia arriba. `@log_call` va arriba para que registre la llamada aunque la validación de abajo la rechace.
+- **`User.__repr__`:** sin él, `@log_call` imprimiría `<adult_user.User object at 0x...>`, que no dice nada.
 - **`@require_adult` revisa todos los `User`:** busca entre los parámetros posicionales y nombrados. Si cualquiera es menor, la función no se ejecuta.
