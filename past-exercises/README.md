@@ -17,7 +17,7 @@ Folders follow the pattern: `##_topic_name/`
 01_fundamentals/
 02_functions/
 03_dictionaries/
-08_new_topic/      ← next available after 07
+10_new_topic/      ← next available after 09
 ```
 
 ---
@@ -85,8 +85,10 @@ past-exercises/
 │   ├── csv/                # Reading and writing CSV files using the csv module
 │   │   └── video_games/    # Project: video game catalog stored in CSV
 │   └── json/               # Reading and writing JSON files using the json module
-└── 08_decorators/          # Decorators, functools.wraps, *args/**kwargs
-    └── decorator_practice/ # log_call, require_numbers, User + require_adult
+├── 08_decorators/          # Decorators, functools.wraps, *args/**kwargs
+│   └── decorator_practice/ # log_call, require_numbers, User + require_adult
+└── 09_data_structures/     # Linked structures built from nodes, without lists/dicts/tuples
+    └── data_structures_practice/ # Stack, DoubleEndedQueue, BinaryTree
 ```
 
 ---
