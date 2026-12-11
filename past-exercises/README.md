@@ -80,11 +80,13 @@ past-exercises/
 │   ├── oop_pillars/        # Encapsulation, inheritance, abstraction, polymorphism
 │   └── student_control/    # Project v2: the same app rewritten with classes
 ├── 06_exceptions/          # Try/except, error handling, input validation
-└── 07_files/
-    ├── txt/                # Reading and writing plain text files
-    ├── csv/                # Reading and writing CSV files using the csv module
-    │   └── video_games/    # Project: video game catalog stored in CSV
-    └── json/               # Reading and writing JSON files using the json module
+├── 07_files/
+│   ├── txt/                # Reading and writing plain text files
+│   ├── csv/                # Reading and writing CSV files using the csv module
+│   │   └── video_games/    # Project: video game catalog stored in CSV
+│   └── json/               # Reading and writing JSON files using the json module
+└── 08_decorators/          # Decorators, functools.wraps, *args/**kwargs
+    └── decorator_practice/ # log_call, require_numbers, User + require_adult
 ```
 
 ---
