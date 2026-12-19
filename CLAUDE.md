@@ -10,10 +10,11 @@
 - macOS, Python 3, standard library only (no pip installs unless I ask).
 
 ## Branches (strict)
-- `test`: the ONLY working branch. All commits and pushes go here. This is what I submit to Lyfter.
-- `main`: protected. Changes only arrive by Pull Request from `test`, merged with "Create a merge commit" (never squash or rebase).
-- After a PR is merged: `git checkout test && git pull origin main && git push`.
-- Never: push to main, create new branches, force push, rewrite history, or delete branches.
+- One branch per Lyfter task, created from the latest `main` and named after the exercise folder path, e.g. `09_data_structures/data_structures_practice`. This is what I submit to Lyfter.
+- `main`: protected. Changes only arrive by Pull Request from the task branch, merged with "Create a merge commit" (never squash or rebase).
+- `test`: older working branch; don't commit to it unless I ask.
+- Create a task branch only after I approve the plan.
+- Never: push to main, force push, rewrite history, or delete branches (I delete merged branches myself).
 
 ## Folder structure (defined in past-exercises/README.md, follow it)
 ```
@@ -25,7 +26,8 @@ past-exercises/
 ├── 05_classes/             (extra_oop/, oop_pillars/, student_control/ = v2, class version)
 ├── 06_exceptions/
 ├── 07_files/               (txt/, csv/, json/)
-└── 08_decorators/          (decorator_practice/)
+├── 08_decorators/          (decorator_practice/)
+└── 09_data_structures/     (data_structures_practice/)
 Archivados/                 long-term summaries of each finished task (Spanish)
 ```
 - Topic folders are `##_topic_name`. A new top-level folder only for a genuinely new topic (next number). Never for a project.
@@ -45,7 +47,7 @@ Archivados/                 long-term summaries of each finished task (Spanish)
    - Move or rename with `git mv`, never copy-and-delete.
    - Never delete a file without asking me.
    - Before any reorganization, verify that no file content is lost.
-7. **Commit** on `test` with a descriptive message, push, and give me the GitHub link to the folder for my Lyfter submission.
+7. **Commit** on the task branch with a descriptive message, push, open the PR to `main`, and give me the GitHub link to the folder for my Lyfter submission.
 8. **Archive.** When the task is finished (code verified, PR opened, or I say `done` / `d`), create `Archivados/AAAA-MM-DD-tema-en-kebab-case.md` following Archivados/PLANTILLA.md. Keep every section; write "no aplica" if one doesn't apply. Add its line to the index in Archivados/README.md.
 
 ## Known state (December 2026)
